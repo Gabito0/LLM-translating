@@ -1,0 +1,6 @@
+faster-whisper==1.0.3
+transformers==4.44.2
+sentencepiece==0.2.0
+sounddevice==0.4.7
+numpy==1.26.4
+torch==2.3.1
